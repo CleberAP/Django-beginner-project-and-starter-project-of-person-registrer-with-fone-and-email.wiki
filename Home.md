@@ -2,4 +2,6 @@
 
 Este repositório foi criado para demonstrar a criação de um sistema básico utilizando Framework Django.
 
-O produto deste projeto é uma página WEB que possibilite cadastrar pessoas e informações como muitos números de telefone e e-mail.
+O produto deste projeto é uma página WEB que possibilita cadastrar pessoas e informações como muitos números de telefone e e-mail.
+
+Também contém um módulo administrativo e controle de tempo de sessão com contador/display na tela do usuário.
