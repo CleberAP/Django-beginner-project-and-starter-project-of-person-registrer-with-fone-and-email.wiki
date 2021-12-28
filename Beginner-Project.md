@@ -4,6 +4,8 @@ Para este tutorial você pode fazer o download das pastas disponibilizadas neste
 
 ## Passo-a-passo
 
+### Criando o projeto e o aplicativo principal
+
 1. crie o projeto ‘django_ini’ no diretório escolhido:
 
 >`django-admin startproject django_ini`
